@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" fill="none">
+<defs>
+ <radialGradient id="glow"><stop stop-color="#ddd6ff"/><stop offset="1" stop-color="#f7f5ff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="tint" x2=".2" y2="1"><stop stop-color="#f6f4ff"/><stop offset=".48" stop-color="#e7e1ff"/><stop offset="1" stop-color="#c8bcff"/></linearGradient>
+ <linearGradient id="edge" x2="1" y2=".8"><stop stop-color="#ab9df8"/><stop offset="1" stop-color="#8167ed"/></linearGradient>
+ <linearGradient id="laser"><stop stop-color="#9063fc" stop-opacity="0"/><stop offset=".5" stop-color="#7547ff"/><stop offset="1" stop-color="#9063fc" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#9986ec" opacity=".43"/></pattern>
+ <filter id="blur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4"/></filter>
+ <path id="cortex" d="M176 62C176 45 155 42 147 54Q131 53 125 70Q111 74 111 90Q97 99 100 115Q89 128 98 143Q92 158 105 170Q105 187 125 192C133 208 146 205 149 205C161 219 177 209 177 195C177 176 175 161 177 144Q174 126 177 110C175 97 179 81 176 62Z"/>
+ <path id="folds" d="M147 54Q142 66 151 71T158 86M125 70Q137 69 138 79C139 89 127 91 129 102M111 90Q122 88 122 81M100 115Q108 104 118 112T137 113Q150 104 145 95M176 79Q169 70 165 72Q157 72 157 62M177 110C173 99 160 103 160 93M176 133C173 123 163 124 160 115M164 124C147 122 153 140 137 137Q126 137 124 125M98 143Q101 130 114 133M105 170Q111 153 126 158Q129 143 113 145M125 192Q118 180 129 174T146 185Q147 191 140 190M126 158Q133 168 145 160T166 165M147 159Q143 145 154 143Q169 140 169 149M149 205Q159 201 158 189T177 178M137 113Q146 112 149 119M158 86Q169 84 170 91"/>
+ <g id="half" stroke-linecap="round" stroke-linejoin="round">
+ <use href="#cortex" fill="url(#tint)" stroke="url(#edge)" stroke-width="2"/>
+ <use href="#folds" stroke="#9b82f0" stroke-width="6" filter="url(#blur)" opacity=".55"/>
+ <use href="#folds" stroke="#fff" stroke-width="3" transform="translate(1 2)"/>
+ <use href="#folds" stroke="#9d89f0" stroke-width="2.1"/>
+ </g>
+</defs>
+<ellipse cx="180" cy="130" rx="180" ry="130" fill="url(#glow)"/>
+<rect x="16" y="15" width="328" height="226" fill="url(#grid)"/>
+<g stroke="#b5a7fb"><circle cx="180" cy="130" r="108" opacity=".5"/><circle cx="180" cy="130" r="124" opacity=".44" stroke-dasharray="3 6"/>
+<path stroke-width="2.7" stroke-linecap="round" d="M68 74V44Q68 33 79 33H109 M251 33H281Q292 33 292 44V74 M68 186V216Q68 227 79 227H109 M251 227H281Q292 227 292 216V186"/>
+<path d="M180 5V255M15 130H345" stroke-dasharray="3 5"/></g>
+<use href="#half"/><use href="#half" transform="translate(360) scale(-1 1)"/>
+<path stroke="url(#laser)" stroke-width="9" filter="url(#blur)" d="M30 130H330"/><path stroke="url(#laser)" stroke-width="2" d="M30 130H330"/>
+<g fill="#845dff" stroke="white" stroke-width="1.5"><circle cx="72" cy="130" r="4"/><circle cx="288" cy="130" r="4"/></g>
+</svg>
